@@ -1,0 +1,46 @@
+<Window x:Class="TurboGarazs.AdatlapWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Jármű adatlap" Width="460" Height="405"
+        Background="#F1F5F9" WindowStartupLocation="CenterOwner">
+    <Grid Margin="24">
+        <!-- 4. feladat: készíts szép adatlapot egyszerű elemekből!
+             Segítség: Border, StackPanel, TextBlock, Button.
+             Kellenek: NevText, TipusText, SebessegText, AllapotText, PontText.
+             A bezáró gomb Click="Bezar_Click" legyen. -->
+        <Border Background="White" CornerRadius="16" Padding="24"
+                 BorderThickness="2">
+            <StackPanel>
+                <TextBlock Text="Adatlap" FontSize="22" FontWeight="Bold"
+                           Foreground="#C2410C" Margin="0,0,0,16"/>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                    <TextBlock Text="Név: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="NevText" FontSize="16" Foreground="#334155"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                    <TextBlock Text="Típus: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="TipusText" FontSize="16" Foreground="#334155"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                    <TextBlock Text="Sebesség: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="SebessegText" FontSize="16" Foreground="#334155"/>
+                </StackPanel >
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                    <TextBlock Text="Állapot: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="AllapotText" FontSize="16" Foreground="#334155"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                    <TextBlock Text="Pont: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="PontText" FontSize="16" Foreground="#334155"/>
+                </StackPanel>
+
+            <!--<Border CornerRadius="12" Padding="2" BorderBrush="#C2410C" BorderThickness="5"!-->
+                <Button Content="Bezárás" Click="Bezar_Click" Height="44" 
+                Background="#C2410C" Foreground="White" FontWeight="Bold"
+                FontSize="15" Cursor="Hand" BorderThickness="0"/>
+                <!--/Border!-->
+                
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

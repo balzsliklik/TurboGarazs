@@ -1,0 +1,39 @@
+<Window x:Class="TurboGarazs.MuhelyWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szerelőműhely" Width="460" Height="350"
+        Background="#F1F5F9" WindowStartupLocation="CenterOwner">
+    <Grid Margin="24">
+        <!-- 5. feladat: készíts műhely-felületet egyszerű elemekből!
+             Legyen: NevText, AllapotText, javító- és mégse-gomb.
+             Kattintás: Click="Javit_Click" és Click="Megse_Click". -->
+        <Border Background="White" CornerRadius="16" Padding="24"
+         BorderThickness="2">
+            <StackPanel>
+                <TextBlock Text="🔧  Műhely" FontSize="22" FontWeight="Bold"
+                   Foreground="#059669" Margin="0,0,0,16"/>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                     <TextBlock Text="Név: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                     <TextBlock x:Name="NevText" FontSize="16" Foreground="#334155"/>
+
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+
+                    <TextBlock Text="Állapot: " FontSize="16" FontWeight="Bold" Foreground="#0F172A"/>
+                    <TextBlock x:Name="AllapotText" FontSize="16" Foreground="#334155"/>
+                </StackPanel>
+
+                <Button Content="Javítás" Click="Javit_Click" Height="44" 
+                    Background="#059669" Foreground="White" FontWeight="Bold" Margin="0, 0, 0, 10"
+                    FontSize="15" Cursor="Hand" BorderThickness="0"/>
+
+                <Button Content="Mégse" Click="Megse_Click" Height="44" 
+                    Background="DarkRed" Foreground="White" FontWeight="Bold"
+                    FontSize="15" Cursor="Hand" BorderThickness="0"/>
+
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
